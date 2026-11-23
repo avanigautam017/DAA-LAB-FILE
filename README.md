@@ -126,7 +126,43 @@ Lakshmangarh, Rajasthan
   <tr>
     <td>14</td>
     <td>Implementing fractional knapsack</td>
-    <td><a href="#program-12-Fractional-Knapsack">Program 14</a></td>
+    <td><a href="#program-14-Fractional-Knapsack">Program 14</a></td>
+  </tr>
+
+  <tr>
+    <td>15</td>
+    <td>Implementing Prim's Algorithm</td>
+    <td><a href="#program-15-Prim's-Algorithm">Program 15</a></td>
+  </tr>
+
+  <tr>
+    <td>16</td>
+    <td>Implementing Kruskal Algorithm</td>
+    <td><a href="#program-16-Kruskal-Algorithm">Program 16</a></td>
+  </tr>
+
+  <tr>
+    <td>17</td>
+    <td>Implementing Binary Search Tree (BST)</td>
+    <td><a href="#program-17-Binary-Search-Tree">Program 17</a></td>
+  </tr>
+
+  <tr>
+    <td>18</td>
+    <td>Implementing Floyd-Warshall Algorithm</td>
+    <td><a href="#program-18-Floyd-Warshall-Algorithm">Program 18</a></td>
+  </tr>
+  
+  <tr>
+    <td>19</td>
+    <td>Implementing Fibonacci Series using Dynamic Programming (DP)</td>
+    <td><a href="#program-19-Fibonacci-Series-using-Dynamic-Programming-(DP)">Program 19</a></td>
+  </tr>
+
+  <tr>
+    <td>20</td>
+    <td>Implementing Fibonacci Series using Recursion</td>
+    <td><a href="#program-20-Fibonacci-Series-using-Recursion">Program 20</a></td>
   </tr>
 </table>
 
@@ -1027,11 +1063,498 @@ else:
 <img width="406" height="270" alt="image" src="https://github.com/user-attachments/assets/684141b0-ef85-4ba0-af75-8de125322674" />
 
 
-
-
 [Back to Index](#index)
 
 
 ---
 <div style="page-break-after: always;"></div>
+
+
+
+# Program 15: Prims Algorithm
+
+## Aim
+
+To write a Python program to implement prims algorithm.
+
+## Program
+
+```
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    # Add a node to the graph
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    # Add an undirected weighted edge
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+        node2.neighbors.append((node1, weight))
+
+    def prim(self, source):
+
+        visited = set()
+        visited.add(source)
+
+        mst = []
+        total_cost = 0
+
+        while len(visited) < len(self.nodes):
+
+            min_weight = float('inf')
+            selected_edge = None
+
+            # Check all edges from visited nodes
+            for node in visited:
+
+                for neighbor, weight in node.neighbors:
+
+                    if neighbor not in visited:
+
+                        if weight < min_weight:
+                            min_weight = weight
+                            selected_edge = (node, neighbor, weight)
+
+            # Stop if graph is disconnected
+            if selected_edge is None:
+                break
+
+            node1, node2, weight = selected_edge
+
+            mst.append((node1, node2, weight))
+            total_cost += weight
+
+            visited.add(node2)
+
+        return mst, total_cost
+
+graph = Graph()
+
+# Create nodes
+A = graph.add_node('A')
+B = graph.add_node('B')
+C = graph.add_node('C')
+D = graph.add_node('D')
+E = graph.add_node('E')
+
+# Add weighted edges
+graph.add_edge(A, B, 2)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, C, 1)
+graph.add_edge(B, D, 4)
+graph.add_edge(C, D, 5)
+graph.add_edge(C, E, 6)
+graph.add_edge(D, E, 2)
+
+# Run Prim's Algorithm
+mst, total_cost = graph.prim(A)
+
+# Display Minimum Spanning Tree
+print("\n===== PRIM'S ALGORITHM =====")
+
+print("\nMinimum Spanning Tree Edges:")
+
+for node1, node2, weight in mst:
+    print(node1.data, "--", node2.data, ":", weight)
+
+print("\nTotal Minimum Cost:", total_cost)
+```
+
+## Sample Output
+
+<img width="726" height="296" alt="image" src="https://github.com/user-attachments/assets/2e7e12a7-2ca2-4ed6-ac97-87d68275f0c9" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 16: Kruskal Algorithm
+
+## Aim
+
+To write a Python program to implement Krushal Algorithm.
+
+## Program
+
+```
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    # Add a node
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    # Add an undirected weighted edge
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+        node2.neighbors.append((node1, weight))
+
+  def kruskal(self):
+
+        edges = []
+
+        # Collect all edges
+        for node in self.nodes:
+            for neighbor, weight in node.neighbors:
+
+                # Avoid duplicate edges
+                if self.nodes.index(node) < self.nodes.index(neighbor):
+                    edges.append((weight, node, neighbor))
+
+        # Sort edges by weight
+        edges.sort(key=lambda edge: edge[0])
+
+        # Initially every node is its own parent
+        parent = {}
+
+        for node in self.nodes:
+            parent[node] = node
+
+        # Find root of a node
+        def find(node):
+            if parent[node] != node:
+                parent[node] = find(parent[node])
+
+            return parent[node]
+
+        # Join two sets
+        def union(node1, node2):
+
+            root1 = find(node1)
+            root2 = find(node2)
+
+            if root1 != root2:
+                parent[root2] = root1
+                return True
+
+            return False
+
+        mst = []
+        total_cost = 0
+
+        # Select edges with minimum weight
+        for weight, node1, node2 in edges:
+
+            if union(node1, node2):
+
+                mst.append((node1, node2, weight))
+                total_cost += weight
+
+            # MST contains V-1 edges
+            if len(mst) == len(self.nodes) - 1:
+                break
+
+        return mst, total_cost
+
+graph = Graph()
+
+# Create nodes
+A = graph.add_node('A')
+B = graph.add_node('B')
+C = graph.add_node('C')
+D = graph.add_node('D')
+E = graph.add_node('E')
+
+# Add weighted edges
+graph.add_edge(A, B, 2)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, C, 1)
+graph.add_edge(B, D, 4)
+graph.add_edge(C, D, 5)
+graph.add_edge(C, E, 6)
+graph.add_edge(D, E, 2)
+
+# Run Kruskal's Algorithm
+mst, total_cost = graph.kruskal()
+
+# Display Minimum Spanning Tree
+print("\n===== KRUSKAL'S ALGORITHM =====")
+
+print("\nMinimum Spanning Tree Edges:")
+
+for node1, node2, weight in mst:
+    print(node1.data, "--", node2.data, ":", weight)
+
+print("\nTotal Minimum Cost:", total_cost)
+```
+
+## Sample Output
+
+<img width="726" height="230" alt="image" src="https://github.com/user-attachments/assets/30a91076-8ad6-40e7-84d5-c83040e7eaf4" />
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+
+# Program 17: Binary Search Tree(BST)
+
+## Aim
+
+To write a Python program to implement Binary Search Tree(BST) .
+
+## Program
+
+```
+# Create Node class
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+
+# Create Tree class
+class Tree:
+    def __init__(self):
+        self.root = None
+
+    # Insert a new node
+    def insert(self, data):
+        new_node = Node(data)
+
+        if self.root is None:
+            self.root = new_node
+        else:
+            self._insert_node(self.root, new_node)
+
+    # Insert node at correct position
+    def _insert_node(self, current, new_node):
+
+        if new_node.data < current.data:
+
+            if current.left is None:
+                current.left = new_node
+            else:
+                self._insert_node(current.left, new_node)
+
+        else:
+
+            if current.right is None:
+                current.right = new_node
+            else:
+                self._insert_node(current.right, new_node)
+
+    # Inorder Traversal (Left, Root, Right)
+    def inorder(self, node):
+
+        if node:
+            self.inorder(node.left)
+
+            print(node.data, end=" ")
+
+            self.inorder(node.right)
+
+    # Display the tree
+    def display(self):
+        self.inorder(self.root)
+        print()
+
+# Create a tree
+tree = Tree()
+
+# Insert elements
+tree.insert(50)
+tree.insert(30)
+tree.insert(70)
+tree.insert(20)
+tree.insert(40)
+tree.insert(60)
+tree.insert(80)
+
+# Display Inorder Traversal
+print("Inorder Traversal:")
+tree.display()
+```
+
+## Sample Output
+
+<img width="726" height="78" alt="image" src="https://github.com/user-attachments/assets/ce9fbbc2-053a-47e7-91a1-c57410de5854" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+
+# Program 18: Floyd-Warshall Algorithm
+
+## Aim
+
+To write a Python program to implement Floyd-Warshall Algorithm using distance matrix .
+
+## Program
+
+```
+# Infinity represents no direct connection
+INF = float('inf')
+
+# Initial Distance Matrix
+dist = [
+    [0,   5,   INF, 10],
+    [INF, 0,   3,   INF],
+    [INF, INF, 0,   1],
+    [INF, INF, INF, 0]
+]
+
+# Number of vertices
+n = len(dist)
+
+# Floyd-Warshall Algorithm
+for k in range(n):
+
+    for i in range(n):
+
+        for j in range(n):
+
+            # Update shortest distance
+            dist[i][j] = min(
+                dist[i][j],
+                dist[i][k] + dist[k][j]
+            )
+
+# Display shortest distance matrix
+print("===== FLOYD-WARSHALL ALGORITHM =====")
+
+print("\nShortest Distance Matrix:\n")
+
+for row in dist:
+    for value in row:
+
+        if value == INF:
+            print("INF", end="\t")
+        else:
+            print(value, end="\t")
+
+    print()
+
+```
+
+## Sample Output
+
+<img width="726" height="202" alt="image" src="https://github.com/user-attachments/assets/f054d127-0446-4d51-91b8-edec2a342b0e" />
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+
+# Program 19: Fibonacci Series using Dynamic Programming (DP)
+
+## Aim
+
+To write a Python program to show Fibonacci Series using Dynamic Programming (DP).
+
+## Program
+
+```
+def fib(n):
+
+    # Handle invalid input
+    if n < 0:
+        print("Please enter a non-negative number.")
+        return None
+
+    # Create DP array
+    dp = [0] * (n + 1)
+
+    # Base cases
+    if n >= 1:
+        dp[1] = 1
+
+    # Calculate Fibonacci numbers
+    for i in range(2, n + 1):
+        dp[i] = dp[i - 1] + dp[i - 2]
+
+    return dp[n]
+
+n = 5
+
+result = fib(n)
+
+print("Fibonacci number at position", n, "is:", result)
+
+```
+
+## Sample Output
+
+<img width="726" height="65" alt="image" src="https://github.com/user-attachments/assets/dc3bb529-c224-4417-910b-1e54e6e4963a" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+
+# Program 20: Fibonacci Series using Recursion
+
+## Aim
+
+To write a Python program to show Fibonacci Series using Recursion.
+
+## Program
+
+```
+def fib(n):
+
+    # Base condition
+    if n < 0:
+        return "Invalid input"
+
+    if n <= 1:
+        return n
+
+    # Recursive call
+    return fib(n - 1) + fib(n - 2)
+
+n = 5
+
+print("Fibonacci number at position", n, "is:", fib(n))
+```
+
+## Sample Output
+
+<img width="727" height="42" alt="image" src="https://github.com/user-attachments/assets/6c29d962-bfe2-4e24-9d33-27d5b446e522" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
 
