@@ -45,124 +45,193 @@ Lakshmangarh, Rajasthan
     <th style="width:25%;">Link</th>
   </tr>
 
-  <tr>
+ <tr>
     <td>1</td>
-    <td>Finding Execution time</td>
-    <td><a href="#program-1-Finding-Execution-Time">Program 1</a></td>
+    <td>Addition of Two Numbers</td>
+    <td><a href="#program-1-Addition-of-Two-Numbers">Program 1</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>2</td>
-    <td>Finding Memory Used</td>
-    <td><a href="#program-2-Finding-Memory-Used">Program 2</a></td>
+    <td>Largest of Three Numbers</td>
+    <td><a href="#program-2-Largest-of-three-numbers">Program 2</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>3</td>
-    <td>Creating Graph</td>
-    <td><a href="#program-3-Create-Graph">Program 3</a></td>
+    <td>Factorial of a Number</td>
+    <td><a href="#program-3-Factorial-of-a-number">Program 3</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>4</td>
-    <td>Multiple Graph</td>
-    <td><a href="#program-4-Mutliple-Graph">Program 4</a></td>
+    <td>Prime Number Check</td>
+    <td><a href="#program-4-Prime-Number-Check">Program 4</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>5</td>
-    <td>Illustrate Undirected Graph</td>
-    <td><a href="#program-5-Undirected-Graph">Program 5</a></td>
+    <td>Fibonacci Series</td>
+    <td><a href="#program-5-Fibonacci-Series">Program 5</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>6</td>
-    <td>Illustrate Directed Graph</td>
-    <td><a href="#program-6-Directed-Graph">Program 6</a></td>
+    <td>Bubble Sort</td>
+    <td><a href="#program-6-Bubble-Sort">Program 6</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>7</td>
-    <td>Illustrate Undirected Weighted Graph</td>
-    <td><a href="#program-7-Undirected-Weighted-Graph">Program 7</a></td>
+    <td>Selection Sort</td>
+    <td><a href="#program-7-Selection-Sort">Program 7</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>8</td>
-    <td>Illustrate Directed Weighted Graph</td>
-    <td><a href="#program-8-Undirected-Weighted-Graph">Program 8</a></td>
+    <td>Insertion Sort</td>
+    <td><a href="#program-8-Insertion-Sort">Program 8</a></td>
   </tr>
-
-  <tr>
+   <tr>
     <td>9</td>
-    <td>Implementing BFS</td>
-    <td><a href="#program-9-Breadth-first Search(BFS)">Program 9</a></td>
+    <td>Merge Sort</td>
+    <td><a href="#program-9-Merge-Sort">Program 9</a></td>
   </tr>
-
   <tr>
     <td>10</td>
-    <td>Implementing DFS</td>
-    <td><a href="#program-10-DFS">Program 10</a></td>
+    <td>Quick Sort</td>
+    <td><a href="#program-10-Quick-Sort">Program 10</a></td>
+  </tr>
+  <tr>
+  <td>11</td>
+    <td>Linear Search</td>
+    <td><a href="#program-11-Linear-Search">Program 11</a></td>
   </tr>
 
-  <tr>
-    <td>11</td>
-    <td>Implementing Dijkstra Function</td>
-    <td><a href="#program-11-Dijkstra-Function">Program 11</a></td>
+  <td>12</td>
+    <td>Binary Search</td>
+    <td><a href="#program-1-Binary-Search">Program 12</a></td>
   </tr>
 
-  <tr>
-    <td>12</td>
-    <td>Implementing Bell-Man Ford</td>
-    <td><a href="#program-12-Bell-Man-Ford">Program 12</a></td>
+  <td>13</td>
+    <td>Comparison of Time Complexities</td>
+    <td><a href="#program-13-Comparison-of-time-complexities">Program 13</a></td>
   </tr>
 
-  <tr>
-    <td>13</td>
-    <td>Implementing knapsack</td>
-    <td><a href="#program-13-Knapsack">Program 13</a></td>
+  <td>14</td>
+    <td>Simple Calculator</td>
+    <td><a href="#program-14-Simple-Calculator">Program 14</a></td>
   </tr>
-
-  <tr>
-    <td>14</td>
-    <td>Implementing fractional knapsack</td>
-    <td><a href="#program-14-Fractional-Knapsack">Program 14</a></td>
-  </tr>
-
-  <tr>
     <td>15</td>
-    <td>Implementing Prim's Algorithm</td>
-    <td><a href="#program-15-Prim's-Algorithm">Program 15</a></td>
+    <td>Finding Execution time</td>
+    <td><a href="#program-15-Finding-Execution-Time">Program 15</a></td>
   </tr>
 
   <tr>
     <td>16</td>
-    <td>Implementing Kruskal Algorithm</td>
-    <td><a href="#program-16-Kruskal-Algorithm">Program 16</a></td>
+    <td>Finding Memory Used</td>
+    <td><a href="#program-16-Finding-Memory-Used">Program 16</a></td>
   </tr>
 
   <tr>
     <td>17</td>
-    <td>Implementing Binary Search Tree (BST)</td>
-    <td><a href="#program-17-Binary-Search-Tree">Program 17</a></td>
+    <td>Creating Graph</td>
+    <td><a href="#program-17-Create-Graph">Program 17</a></td>
   </tr>
 
   <tr>
     <td>18</td>
-    <td>Implementing Floyd-Warshall Algorithm</td>
-    <td><a href="#program-18-Floyd-Warshall-Algorithm">Program 18</a></td>
+    <td>Multiple Graph</td>
+    <td><a href="#program-18-Mutliple-Graph">Program 18</a></td>
   </tr>
-  
+
   <tr>
     <td>19</td>
-    <td>Implementing Fibonacci Series using Dynamic Programming (DP)</td>
-    <td><a href="#program-19-Fibonacci-Series-using-Dynamic-Programming-(DP)">Program 19</a></td>
+    <td>Illustrate Undirected Graph</td>
+    <td><a href="#program-19-Undirected-Graph">Program 19</a></td>
   </tr>
 
   <tr>
     <td>20</td>
+    <td>Illustrate Directed Graph</td>
+    <td><a href="#program-20-Directed-Graph">Program 20</a></td>
+  </tr>
+
+  <tr>
+    <td>21</td>
+    <td>Illustrate Undirected Weighted Graph</td>
+    <td><a href="#program-21-Undirected-Weighted-Graph">Program 21</a></td>
+  </tr>
+
+  <tr>
+    <td>22</td>
+    <td>Illustrate Directed Weighted Graph</td>
+    <td><a href="#program-22-Undirected-Weighted-Graph">Program 22</a></td>
+  </tr>
+
+  <tr>
+    <td>23</td>
+    <td>Implementing BFS</td>
+    <td><a href="#program-23-Breadth-first Search(BFS)">Program 23</a></td>
+  </tr>
+
+  <tr>
+    <td>24</td>
+    <td>Implementing DFS</td>
+    <td><a href="#program-24-DFS">Program 24</a></td>
+  </tr>
+
+  <tr>
+    <td>25</td>
+    <td>Implementing Dijkstra Function</td>
+    <td><a href="#program-25-Dijkstra-Function">Program 25</a></td>
+  </tr>
+
+  <tr>
+    <td>26</td>
+    <td>Implementing Bell-Man Ford</td>
+    <td><a href="#program-26-Bell-Man-Ford">Program 26</a></td>
+  </tr>
+
+  <tr>
+    <td>27</td>
+    <td>Implementing knapsack</td>
+    <td><a href="#program-27-Knapsack">Program 27</a></td>
+  </tr>
+
+  <tr>
+    <td>28</td>
+    <td>Implementing fractional knapsack</td>
+    <td><a href="#program-28-Fractional-Knapsack">Program 28</a></td>
+  </tr>
+
+  <tr>
+    <td>29</td>
+    <td>Implementing Prim's Algorithm</td>
+    <td><a href="#program-29-Prim's-Algorithm">Program 29</a></td>
+  </tr>
+
+  <tr>
+    <td>30</td>
+    <td>Implementing Kruskal Algorithm</td>
+    <td><a href="#program-30-Kruskal-Algorithm">Program 30</a></td>
+  </tr>
+
+  <tr>
+    <td>31</td>
+    <td>Implementing Binary Search Tree (BST)</td>
+    <td><a href="#program-31-Binary-Search-Tree">Program 31</a></td>
+  </tr>
+
+  <tr>
+    <td>32</td>
+    <td>Implementing Floyd-Warshall Algorithm</td>
+    <td><a href="#program-32-Floyd-Warshall-Algorithm">Program 32</a></td>
+  </tr>
+  
+  <tr>
+    <td>33</td>
+    <td>Implementing Fibonacci Series using Dynamic Programming (DP)</td>
+    <td><a href="#program-33-Fibonacci-Series-using-Dynamic-Programming-(DP)">Program 33</a></td>
+  </tr>
+
+  <tr>
+    <td>34</td>
     <td>Implementing Fibonacci Series using Recursion</td>
-    <td><a href="#program-20-Fibonacci-Series-using-Recursion">Program 20</a></td>
+    <td><a href="#program-34-Fibonacci-Series-using-Recursion">Program 34</a></td>
   </tr>
 </table>
 
@@ -171,7 +240,607 @@ Lakshmangarh, Rajasthan
 
 <div style="page-break-after: always;"></div>
 
-# Program 1: Finding Execution Time
+# Program 1: Addition of Two Numbers
+
+## Aim
+
+To write a Python program to calculate addition of two numbers.
+
+## Program
+
+```
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+sum = a + b
+print("Sum =", sum)
+```
+
+## Sample Output
+
+<img width="727" height="162" alt="image" src="https://github.com/user-attachments/assets/137647c4-4d26-4957-b8ca-b3c441fe4cac" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 2: Largest of Three Numbers
+
+## Aim
+
+To write a Python program to find largest of three numbers.
+
+## Program
+
+```
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    largest = a
+elif b >= a and b >= c:
+    largest = b
+else:
+    largest = c
+
+print("Largest number =", largest)
+```
+
+## Sample Output
+
+<img width="687" height="157" alt="image" src="https://github.com/user-attachments/assets/11fbb24a-062c-48c4-8a8b-49b0f43d64eb" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 3: Factorial of a Number
+
+## Aim
+
+To write a Python program to find factorial of a number.
+
+## Program
+
+```
+n = int(input("Enter a number: "))
+fact = 1
+for i in range(1, n + 1):
+    fact = fact * i
+print("Factorial =", fact)
+```
+
+## Sample Output
+
+<img width="717" height="141" alt="image" src="https://github.com/user-attachments/assets/87cf48e1-9b3c-4db0-9188-6a1729f70bd7" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 4: Prime Number Check
+
+## Aim
+
+To write a Python program to check prime number.
+
+## Program
+
+```
+n = int(input("Enter a number: "))
+
+if n <= 1:
+    print("Not a Prime Number")
+else:
+    for i in range(2, n):
+        if n % i == 0:
+            print("Not a Prime Number")
+            break
+    else:
+        print("Prime Number")
+```
+
+## Sample Output
+
+<img width="688" height="147" alt="image" src="https://github.com/user-attachments/assets/ce7ed079-7d8a-4aae-8883-1a32dd57fa52" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 5: Fibonacci Series
+
+## Aim
+
+To write a Python program to illustrate fibonacci series.
+
+## Program
+
+```
+n = int(input("Enter the number of terms: "))
+
+a = 0
+b = 1
+
+for i in range(n):
+    print(a, end=" ")
+    c = a + b
+    a = b
+    b = c
+```
+
+## Sample Output
+
+<img width="712" height="82" alt="image" src="https://github.com/user-attachments/assets/2791670a-d1aa-437e-a0db-073b83bb345a" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 6: Bubble Sort
+
+## Aim
+
+To write a Python program to illustrate bubble sort.
+
+## Program
+
+```
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+for i in range(n):
+    for j in range(0, n-i-1):
+        if arr[j] > arr[j+1]:
+            arr[j], arr[j+1] = arr[j+1], arr[j]
+
+print("Sorted array:", arr)
+```
+
+## Sample Output
+
+<img width="692" height="218" alt="image" src="https://github.com/user-attachments/assets/291a724d-c2da-4020-8f5e-7fbbdb1458cc" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 7: Selection Sort
+
+## Aim
+
+To write a Python program to illustrate Selection Sort.
+
+## Program
+
+```
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+for i in range(n):
+    min_index = i
+
+    for j in range(i + 1, n):
+        if arr[j] < arr[min_index]:
+            min_index = j
+
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+
+print("Sorted array:", arr)
+```
+
+## Sample Output
+
+<img width="713" height="137" alt="image" src="https://github.com/user-attachments/assets/b99e3fc8-e741-41bb-a94b-556819d4cae0" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 8: Insertion Sort
+
+## Aim
+
+To write a Python program to illustrate insertion sort.
+
+## Program
+
+```
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+for i in range(1, n):
+    key = arr[i]
+    j = i - 1
+
+    while j >= 0 and arr[j] > key:
+        arr[j + 1] = arr[j]
+        j = j - 1
+
+    arr[j + 1] = key
+
+print("Sorted array:", arr)
+```
+
+## Sample Output
+
+<img width="727" height="236" alt="image" src="https://github.com/user-attachments/assets/0ffef4b4-0899-4c68-9d31-a4b8aca9ccfe" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 9: Merge Sort
+
+## Aim
+
+To write a Python program to illustrate merge sort.
+
+## Program
+
+```
+def merge_sort(arr):
+    if len(arr) > 1:
+
+        mid = len(arr) // 2
+
+        left = arr[:mid]
+        right = arr[mid:]
+
+        merge_sort(left)
+        merge_sort(right)
+
+        i = j = k = 0
+
+        while i < len(left) and j < len(right):
+            if left[i] < right[j]:
+                arr[k] = left[i]
+                i += 1
+            else:
+                arr[k] = right[j]
+                j += 1
+            k += 1
+
+        while i < len(left):
+            arr[k] = left[i]
+            i += 1
+            k += 1
+
+        while j < len(right):
+            arr[k] = right[j]
+            j += 1
+            k += 1
+
+
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+merge_sort(arr)
+
+print("Sorted array:", arr)
+```
+
+## Sample Output
+
+<img width="667" height="168" alt="image" src="https://github.com/user-attachments/assets/37a920d2-87d3-495c-8851-5be7452459ef" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 10: Quick Sort
+
+## Aim
+
+To write a Python program to illustrate Quick Sort.
+
+## Program
+
+```
+def quick_sort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    pivot = arr[0]
+
+    left = []
+    right = []
+
+    for i in arr[1:]:
+        if i <= pivot:
+            left.append(i)
+        else:
+            right.append(i)
+
+    return quick_sort(left) + [pivot] + quick_sort(right)
+
+
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+result = quick_sort(arr)
+
+print("Sorted array:", result)
+```
+
+## Sample Output
+
+<img width="695" height="188" alt="image" src="https://github.com/user-attachments/assets/9aa6c44d-bb4b-41a4-857f-6bd072798f02" />
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 11: Linear Search
+
+## Aim
+
+To write a Python program to find element by linear search.
+
+## Program
+
+```
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+key = int(input("Enter element to search: "))
+
+found = False
+
+for i in range(n):
+    if arr[i] == key:
+        print("Element found at position:", i + 1)
+        found = True
+        break
+
+if found == False:
+    print("Element not found")
+```
+
+## Sample Output
+
+<img width="727" height="213" alt="image" src="https://github.com/user-attachments/assets/34f27ea2-655f-48d6-8c7e-618ec291fe90" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 12: Binary Search
+
+## Aim
+
+To write a Python program to find element by binary search.
+
+## Program
+
+```
+n = int(input("Enter number of elements: "))
+
+arr = []
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    arr.append(x)
+
+arr.sort()
+
+print("Sorted array:", arr)
+
+key = int(input("Enter element to search: "))
+
+low = 0
+high = n - 1
+found = False
+
+while low <= high:
+    mid = (low + high) // 2
+
+    if arr[mid] == key:
+        print("Element found at position:", mid + 1)
+        found = True
+        break
+
+    elif key < arr[mid]:
+        high = mid - 1
+
+    else:
+        low = mid + 1
+
+if found == False:
+    print("Element not found")
+```
+
+## Sample Output
+
+<img width="681" height="232" alt="image" src="https://github.com/user-attachments/assets/b8257b6b-1793-4bc9-babf-f02e67e2f75e" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 13: Comparison of time complexities
+
+## Aim
+
+To write a Python program to illustrate comparison of time complexities.
+
+## Program
+
+```# Comparison of Time Complexities
+
+import time
+
+def constant(n):
+    return 1
+
+def linear(n):
+    for i in range(n):
+        pass
+
+def quadratic(n):
+    for i in range(n):
+        for j in range(n):
+            pass
+
+n = int(input("Enter the value of n: "))
+
+start = time.time()
+constant(n)
+end = time.time()
+print("O(1) Time:", end - start)
+
+start = time.time()
+linear(n)
+end = time.time()
+print("O(n) Time:", end - start)
+
+start = time.time()
+quadratic(n)
+end = time.time()
+print("O(n^2) Time:", end - start)
+```
+
+## Sample Output
+
+<img width="702" height="125" alt="image" src="https://github.com/user-attachments/assets/9ac7bb60-025f-4ce8-abc5-7bd130af8a97" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 14: Simple Calculator
+
+## Aim
+
+To write a Python program to design simple calculator.
+
+## Program
+
+```# Simple Calculator
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("1. Addition (+)")
+print("2. Subtraction (-)")
+print("3. Multiplication (*)")
+print("4. Division (/)")
+
+choice = input("Enter your choice: ")
+
+if choice == '+':
+    print("Result =", a + b)
+
+elif choice == '-':
+    print("Result =", a - b)
+
+elif choice == '*':
+    print("Result =", a * b)
+
+elif choice == '/':
+    if b != 0:
+        print("Result =", a / b)
+    else:
+        print("Division by zero is not allowed")
+
+else:
+    print("Invalid choice")
+```
+
+## Sample Output
+
+<img width="726" height="231" alt="image" src="https://github.com/user-attachments/assets/dffb71a8-ac38-40cf-b9c2-9b8789030e26" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 15: Finding Execution Time
 
 ## Aim
 
@@ -203,7 +872,7 @@ print("Execution Time:", end - start, "seconds")
 
 <div style="page-break-after: always;"></div>
 
-# Program 2: Finding Memory Used
+# Program 16: Finding Memory Used
 
 ## Aim
 
@@ -236,7 +905,7 @@ tracemalloc.stop()
 
 <div style="page-break-after: always;"></div>
 
-# Program 3: Create Graph
+# Program 17: Create Graph
 
 ## Aim
 
@@ -268,7 +937,7 @@ plt.show()
 
 <div style="page-break-after: always;"></div>
 
-# Program 4: Multiple Graph
+# Program 18: Multiple Graph
 
 ## Aim
 
@@ -306,7 +975,7 @@ plt.show()
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 5: Undirected Graph
+# Program 19: Undirected Graph
 
 ## Aim
 
@@ -370,7 +1039,7 @@ g.print_graph()
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 6: Directed Graph
+# Program 20: Directed Graph
 
 ## Aim
 
@@ -433,7 +1102,7 @@ g.print_graph()
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 7: Undirected Weighted Graph
+# Program 21: Undirected Weighted Graph
 ## Aim
 
 To write a Python program to create a undirected weighted Graph.
@@ -494,7 +1163,7 @@ g.print_graph()
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 8: Directed Weighted Graph
+# Program 22: Directed Weighted Graph
 ## Aim
 
 To write a Python program to create a Directed Weighted Graph.
@@ -557,7 +1226,7 @@ g.print_graph()
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 9: Breadth-first Search(BFS) 
+# Program 23: Breadth-first Search(BFS) 
 
 ## Aim
 
@@ -630,7 +1299,7 @@ g.BFS(a)
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 10: DFS
+# Program 24: DFS
 
 ## Aim
 
@@ -697,7 +1366,7 @@ g.DFS(a)
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 11: Dijkstra Function
+# Program 25: Dijkstra Function
 
 ## Aim
 
@@ -791,7 +1460,7 @@ for node, dist in distances.items():
 ---
 <div style="page-break-after: always;"></div>
 
-# Program 12: Bell-Man Ford
+# Program 26: Bell-Man Ford
 
 ## Aim
 
@@ -890,7 +1559,7 @@ if distances is not None:
 
 
 
-# Program 13: Knapsack
+# Program 27: Knapsack
 
 ## Aim
 
@@ -967,7 +1636,7 @@ greedy_knapsack(weights, profits, capacity)
 
 
 
-# Program 14: Fractional Knapsack
+# Program 28: Fractional Knapsack
 
 ## Aim
 
@@ -1071,7 +1740,7 @@ else:
 
 
 
-# Program 15: Prims Algorithm
+# Program 29: Prims Algorithm
 
 ## Aim
 
@@ -1182,7 +1851,7 @@ print("\nTotal Minimum Cost:", total_cost)
 
 <div style="page-break-after: always;"></div>
 
-# Program 16: Kruskal Algorithm
+# Program 30: Kruskal Algorithm
 
 ## Aim
 
@@ -1312,7 +1981,7 @@ print("\nTotal Minimum Cost:", total_cost)
 <div style="page-break-after: always;"></div>
 
 
-# Program 17: Binary Search Tree(BST)
+# Program 31: Binary Search Tree(BST)
 
 ## Aim
 
@@ -1405,7 +2074,7 @@ tree.display()
 <div style="page-break-after: always;"></div>
 
 
-# Program 18: Floyd-Warshall Algorithm
+# Program 32: Floyd-Warshall Algorithm
 
 ## Aim
 
@@ -1469,7 +2138,7 @@ for row in dist:
 <div style="page-break-after: always;"></div>
 
 
-# Program 19: Fibonacci Series using Dynamic Programming (DP)
+# Program 33: Fibonacci Series using Dynamic Programming (DP)
 
 ## Aim
 
@@ -1519,7 +2188,7 @@ print("Fibonacci number at position", n, "is:", result)
 <div style="page-break-after: always;"></div>
 
 
-# Program 20: Fibonacci Series using Recursion
+# Program 34: Fibonacci Series using Recursion
 
 ## Aim
 
